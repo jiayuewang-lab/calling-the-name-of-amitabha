@@ -17,3 +17,18 @@ nav{display:flex;gap:27px}nav a{font-size:11px;letter-spacing:.04em;text-decorat
 .sources{background:var(--cream)}.sources-intro{max-width:680px;color:#645a52;font-size:13px;margin-bottom:35px}.bibliography{padding-left:20px;max-width:900px}.bibliography li{padding:10px 0 10px 8px;font-size:12px;border-bottom:1px solid #e2d8ca}.art-credits{margin-top:55px;padding-top:25px;border-top:1px solid #d9cdbb}.art-credits h3{font-family:"Cormorant Garamond",serif;font-size:25px;font-weight:500}.art-credits p{font-size:10px;color:var(--muted);margin:7px 0}
 footer{background:#24191c;color:#d8c8b4;padding:25px 6vw;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.1em}footer span:first-child{color:var(--gold)}
 @media(max-width:760px){.site-header{padding:0 5vw}.menu-toggle{display:block;color:var(--wine)}nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:20px 7vw;flex-direction:column;gap:14px;border-bottom:1px solid #e6ddcf}nav.open{display:flex}.hero{height:76vh;min-height:560px}.hero-content{margin-left:3%;padding:40px 7vw}.hero-note{display:none}.section{padding:75px 7vw}.intro-grid,.feature-grid,.nianfo-grid,.closing-visual{grid-template-columns:1fr;gap:35px}.image-break{height:300px}.pureland-heading{display:block}.pureland-art{height:300px}.three-notes,.triad{grid-template-columns:1fr;gap:28px}.closing-visual img{height:330px}.closing-visual>div{padding:50px 8vw}.faith h2{margin-bottom:42px}footer{gap:10px;flex-direction:column}.practice-card{padding:28px}}
+
+sup a{color:#9a7948;text-decoration:none;font-size:10px;font-weight:600;padding-left:2px}sup a:hover{text-decoration:underline}.bibliography li:target{background:#f4e8d2;scroll-margin-top:90px}
+
+.image-caption a,.image-credit{color:#e6d4b4;text-decoration:underline;text-underline-offset:3px;font-size:9px}
+.image-credit{display:block;color:#8c7049;margin-top:7px}
+.pureland-art{position:relative}
+.pureland-art .image-caption{left:0;right:0;bottom:0}
+.listen-panel{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:22px 0 12px}
+.listen-button{border:1px solid var(--gold);background:var(--wine);color:#fff8ec;padding:10px 14px;font:600 10px Inter,Arial,sans-serif;letter-spacing:.05em;cursor:pointer}
+.listen-button:hover{background:var(--wine2)}
+.listen-button.secondary{background:transparent;color:var(--wine)}
+.listen-status{font-size:10px;color:var(--muted);flex-basis:100%}
+.closing-credit{grid-column:1;color:#e7d7c2;background:#281c1d;padding:8px 14px;margin:0;font-size:9px}
+.bibliography li{scroll-margin-top:90px}
+@media(max-width:760px){.closing-credit{grid-column:1}.image-caption{font-size:8px}}
